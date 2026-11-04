@@ -1,0 +1,2 @@
+# Krazy-tech
+new project
